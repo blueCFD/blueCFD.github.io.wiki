@@ -1,11 +1,7 @@
 #summary Front-page for the Issue tracker
 
 = Introduction =
-The issue tracker here at blueCFD-!SingleCore is to be used only for reporting bugs that occur with the packages provided by blueCFD-SingleCore. Users of the blueCFD service should not report bugs on this tracker, unless you are instructed to do so by the people at [http://www.bluecape.com.pt blueCAPE Lda].
+The issue tracker here at blueCFD-!SingleCore is to be used only for reporting bugs that occur with the packages provided by blueCFD-!SingleCore. Users of the blueCFD service should not report bugs on this tracker, unless you are instructed to do so by the people at [http://www.bluecape.com.pt blueCAPE Lda].
 
 = Details =
-
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
+To view and report issues, please click here: [Issues Issue tracker]
