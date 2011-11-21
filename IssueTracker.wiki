@@ -1,7 +1,7 @@
 #summary Front-page for the Issue tracker
 
 = Introduction =
-The issue tracker here at [https://code.google.com/p/bluecfd-singlecore/ blueCFD-!SingleCore] is to be used only for reporting bugs that occur with the packages provided by [https://code.google.com/p/bluecfd-singlecore/ blueCFD-!SingleCore].
+The issue tracker here at [https://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] is to be used only for reporting bugs that occur with the packages provided by [https://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore].
 
 Users of blueCAPE's blueCFD service should not report bugs on this tracker, unless instructed to do so by the people at [http://www.bluecape.com.pt blueCAPE Lda].
 
