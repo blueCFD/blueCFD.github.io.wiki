@@ -1,0 +1,7 @@
+#summary blueCFD-SingleCore User Guide
+
+= Introduction =
+This will be the brief User Guide for blueCFD-SingleCore.
+
+= Details =
+*TODO*
