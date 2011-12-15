@@ -2,8 +2,8 @@
 
 = Introduction =
 The issue tracker here at [https://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] is to be used only for reporting bugs that occur with:
-* the packages provided by [https://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore];
-* when (cross-)compiling the source codes provided in the repositories.
+ * the packages provided by [https://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore];
+ * when (cross-)compiling the source codes provided in the repositories.
 
 Users of [http://www.bluecape.com.pt blueCAPE]'s blueCFD service should not report bugs on this tracker, unless instructed to do so by the people at [http://www.bluecape.com.pt blueCAPE Lda].
 
