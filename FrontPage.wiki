@@ -1,0 +1,19 @@
+#summary Sandbox for the front page
+#labels Deprecated
+
+*This project is currently under development*. More information will be provided when available.
+
+For more information about the main blueCFD product/service provided by [http://www.bluecape.com.pt blueCAPE Lda], please see the respective site: [http://www.bluecape.com.pt/blueCFD/ blueCFD product/service]. 
+
+Follow us on Twitter [http://twitter.com/bluecapept @bluecapept] for our short news reports!
+
+<br/>
+= Brief Instructions =
+To the left you can already find the [http://code.google.com/p/bluecfd-singlecore/downloads/detail?name=blueCFD-SingleCore-2.0-1-setup.exe blueCFD-SingleCore installer]. Instructions on how to install it and how to use blueCFD-SingleCore still need to be written, but it should be straight forward:
+ # Download and install blueCFD-SingleCore. It will in turn download and install the selected options.
+ # After installed, a new group named "blueCFD-SingleCore 2.0" should be created in your Windows start menu.
+   * There you will find links for launching a Windows Command Line for a particular architecture.
+   * There you will also find several other useful links.
+ # Follow the instructions for OpenFOAM's official online [http://www.openfoam.com/docs/user/ User Guide]. You should take into account that some commands will have to be adapted to the Windows Command Line (CMD). For example:
+   * In Linux: `cp -r $FOAM_TUTORIALS $FOAM_RUN`
+   * In Windows: `xcopy /S /E %FOAM_TUTORIALS%\*.* %FOAM_RUN%\`
