@@ -24,7 +24,7 @@ Currently, not all applications available in blueCFD and blueCFD-!SingleCore hav
 
 = License =
 
-The blueCFD and blueCFD-SingleCore packages are provided under the [http://www.gnu.org/licenses/gpl.html GNU Public License] (GPL version 3 or above), as are most of the software applications included in this package. This includes the NO WARRANTY point indicated in the [http://www.gnu.org/licenses/gpl.html GPL].
+The blueCFD and blueCFD-!SingleCore packages are provided under the [http://www.gnu.org/licenses/gpl.html GNU Public License] (GPL version 3 or above), as are most of the software applications included in this package. This includes the NO WARRANTY point indicated in the [http://www.gnu.org/licenses/gpl.html GPL].
 
 [http://www.openfoam.com OpenFOAM] is free software; you can redistribute it and/or modify it under the terms of the [http://www.gnu.org/licenses/gpl.html GNU General Public License] as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version. See the <a href="http://openfoam20x.bluecfd-singlecore.googlecode.com/git/COPYING">COPYING</a> file for a description of the GNU General Public License terms under which you can copy the files.
 
