@@ -1,6 +1,6 @@
 #summary Links for the sidebar
 #labels Featured
   * [UserGuide blueCFD-SingleCore User Guide]
-  * [CrossCompilingOpenFOAM20 Cross-compiling OpenFOAM 2.0 in Linux for Windows]
+  * [CrossCompilingOpenFOAM20 Cross-compiling OpenFOAM 2.0]
   * [IssueTracker Issue tracker]
   * [Disclaimer Disclaimer, Legal and Trade marks]
