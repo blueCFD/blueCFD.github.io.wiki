@@ -1,9 +1,44 @@
 #summary blueCFD-SingleCore User Guide
 #sidebar SideBar
+
+Table of Contents:
 <wiki:toc max_depth="3" />
+<br/>
 
-= Introduction =
-This will be the brief User Guide for blueCFD-!SingleCore.
+= Installation =
+When running the installer `blueCFD-SingleCore-2.0-1-setup.exe`, if a dialogue box pops up, it will read the following text:
+  You seem to be either an Administrator or a Power User of this machine, so you have two possible installation methods:
+    Press the "Yes" button for installing blueCFD-SingleCore for all users.<br>
+    Or Press the "No" button for installing for yourself only.
+  Be advised that when installing blueCFD-SingleCore for all users, you should install it in a permissive folder, such as "C:\blueCFD-SC-2.0".
 
-= Details =
-*TODO*
+Here is what each option entails:
+  * If you answer *Yes*:
+    # The setup application will try to install it in the `Program Files` folder in the machine where the installer is being executed.<br> As a global installation, the following default folders will be used:
+     * Windows 32bit: `C:\Program Files`
+     * Windows 64bit: `C:\Program Files (x86)`
+    # The global `Start Menu` folder (on the Windows symbol button on the lower left corner) will be used for placing the links and shortcuts for the installed features of blueCFD-!SingleCore.
+    # Nonetheless, the blueCFD-!SingleCore installer currently does not take into account more complex installation folder structures. In other words, blueCFD-!SingleCore is currently hard-coded for a single user named `ofuser`, in order to avoid problems with spaces in user names.
+    # After choosing the installation mode (or custom options), you'll be presented with the list of options chosen to be installed.
+    # When using the downloadable version of blueCFD-!SingleCore, most of those options will need to download the necessary packages to be installed along with it. In case the download fails, you'll be instructed that a list of files to be downloaded is provided on the respective downloads folder. Please download them manually in case the installer cannot download them on its own.
+  * If you answer *No*:
+    # The setup application will try to install it in your personal working area.<br>By installing in your personal work area, the default folders to be used are as follows:
+      * The default target folder path will be based on your personal `Application Data` folder. This will vary depending on your Windows version and said folder is sometimes hidden. The usual folder where blueCFD will ask to be installed at is:
+        * Windows XP: `C:\Documents and Settings\your user name here\Application Data\blueCFD-2.0`
+        * Windows Vista and 7: `C:\Users\your user name here\AppData\Roaming\blueCFD-2.0`
+      * Your personal `Start Menu` folder (on the Windows symbol button on the lower left corner) will be used for placing the links and shortcuts for the installed features of blueCFD-!SingleCore.
+    # During installation you will be asked if those are in fact the folders where you want to place blueCFD-!SingleCore, which you can change.<br>Keep in mind that if you install blueCFD-!SingleCore in some other location, the links and shortcuts will only be accessible to your user on:
+      * the machine where you installed blueCFD-!SingleCore;
+      * or in your transferable account, in case of a domain installation at your work office. Warning: This means that somewhere between 0.8 and 1.4GB of data will be copied to your roaming account on the domain server! Contact your systems administrator for more information.
+    # After choosing the installation mode (or custom options), you'll be presented with the list of options chosen to be installed.
+    # When using the downloadable version of blueCFD-!SingleCore, most of those options will need to download the necessary packages to be installed along with it. In case the download fails, you'll be instructed that a list of files to be downloaded is provided on the respective downloads folder. Please download them manually in case the installer cannot download them on its own.
+
+<br/>
+= Usage Notes =
+In this chapter the reader is introduced to the basics of using blueCFD-!SingleCore and a few tips on how to get around it.
+
+== Using Windows Command Line (CMD) ==
+To start a Windows Command Line window with a desired architecture, go to the group at the `Start Menu` entitled `blueCFD-SingleCore 2.0` and select one of the following shortcuts (depends on installation options):
+  * Command Line with mingw-w32 DP
+  * Command Line with mingw-w32 SP
+  * Command Line with mingw-w64 DP
