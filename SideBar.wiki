@@ -2,5 +2,5 @@
 #labels Featured
   * [UserGuide blueCFD-SingleCore User Guide]
   * [CrossCompilingOpenFOAM20 Cross-compiling OpenFOAM 2.0]
-  * [IssueTracker Issue tracker]
+  * [IssueTracker Issue Tracker]
   * [Disclaimer Disclaimer, Legal and Trade marks]
