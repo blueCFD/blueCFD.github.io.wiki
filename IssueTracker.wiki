@@ -1,4 +1,5 @@
 #summary Front-page for the Issue tracker
+#sidebar SideBar
 
 = Introduction =
 The issue tracker here at [https://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] is to be used only for reporting bugs that occur with:
