@@ -1,6 +1,8 @@
 #summary Cross-compiling OpenFOAM 2.0 in Linux for Windows
 #sidebar SideBar
 
+<wiki:toc max_depth="3" />
+
 = Introduction =
 
 Here will be placed the instructions for Cross-Compiling OpenFOAM 2.0 in Linux for Windows.
