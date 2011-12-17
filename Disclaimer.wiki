@@ -6,7 +6,7 @@
 = Disclaimer and Trade marks =
 
 Trademarks:
- * [http://www.openfoam.com OPENFOAM] is a registered trademark of [SGI Corp http://www.openfoam.org].
+ * [http://www.openfoam.com OPENFOAM] is a registered trademark of [http://www.openfoam.org SGI Corp].
  * [http://www.paraview.org ParaView] is a registered trademark of [http://www.kitware.com Kitware].
  * [http://www.linuxfoundation.org/ Linux] is a registered trademark of Linus Torvalds.
  * Windows XP, Vista and 7 operating systems are registered trademarks of [http://www.microsoft.com Microsoft].
