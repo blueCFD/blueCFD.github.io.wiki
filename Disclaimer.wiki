@@ -1,5 +1,6 @@
 #summary Disclaimer, Legal and Trade marks
 #labels Featured
+#sidebar SideBar
 <wiki:toc max_depth="3" />
 
 = Disclaimer and Trade marks =
