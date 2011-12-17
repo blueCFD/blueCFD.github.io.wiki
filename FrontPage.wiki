@@ -13,4 +13,4 @@ This offering is not approved or endorsed by the companies and people that own t
 = Getting started =
 Read the [UserGuide blueCFD-SingleCore User Guide] for learning how to install and start to use blueCFD-!SingleCore.
 
-Follow blueCAPE on Twitter [http://twitter.com/bluecapept @bluecapept] for short news reports about blueCFD, blueCFD-!SingleCore and other offerings.
+Follow blueCAPE on Twitter [http://twitter.com/bluecapept @bluecapept] for short news reports about [http://www.bluecape.com.pt/blueCFD blueCFD], [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] and other offerings.
