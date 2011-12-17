@@ -1,4 +1,6 @@
 #summary blueCFD-SingleCore User Guide
+#sidebar SideBar
+<wiki:toc max_depth="3" />
 
 = Introduction =
 This will be the brief User Guide for blueCFD-!SingleCore.
