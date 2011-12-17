@@ -1,4 +1,5 @@
 #summary Cross-compiling OpenFOAM 2.0 in Linux for Windows
+#sidebar SideBar
 
 = Introduction =
 
