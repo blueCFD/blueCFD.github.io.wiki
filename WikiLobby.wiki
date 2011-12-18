@@ -11,3 +11,5 @@ A brief overview:
   * Don't want to spend time learning how to (cross-)compile OpenFOAM® for using on Windows and need its full power unleashed on Windows, then head to the main project [http://www.bluecape.com.pt/blueCFD blueCFD] for more information.
 
 To your left you should be able to see the side-bar menu, which gives you a more detailed structure of this project's wiki.
+
+For a full list of wiki pages available can be [http://code.google.com/p/bluecfd-singlecore/w/list seen here].
