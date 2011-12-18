@@ -1,0 +1,13 @@
+#summary Lobby: all depends on what you want to do!
+#labels Featured
+#sidebar SideBar
+
+Welcome to [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore]'s Wiki Lobby. Here you are briefly introduced to several directions that you can go, depending on your objectives.
+
+A brief overview:
+  * To know stuff about legal issues and trade marks of other projects that blueCFD-!SingleCore is based on, see the [Disclaimer Disclaimer, Legal and Trade marks] page.
+  * Simply want to install and start using blueCFD-!SingleCore, then head on to the [UserGuide blueCFD-SingleCore User Guide].
+  * Want to unleash the full power of OpenFOAM® on Windows and/or Linux with your own hands, then head on to the [CompilingOpenFOAM Compiling OpenFOAM] page.
+  * Don't want to spend time learning how to (cross-)compile OpenFOAM® for using on Windows and need its full power unleashed on Windows, then head to the main project [http://www.bluecape.com.pt/blueCFD blueCFD] for more information.
+
+To your left you should be able to see the side-bar menu, which gives you a more detailed structure of this project's wiki.
