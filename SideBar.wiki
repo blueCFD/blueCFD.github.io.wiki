@@ -1,5 +1,4 @@
 #summary Links for the sidebar
-#labels Featured
   * [UserGuide blueCFD-SingleCore User Guide]
   * [CompilingOpenFOAM Compiling OpenFOAM]
     * [Packages4Compiling Packages for Compiling]
