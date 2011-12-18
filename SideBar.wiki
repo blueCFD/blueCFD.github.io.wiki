@@ -1,8 +1,8 @@
 #summary Links for the sidebar
+  * [WikiLobby Lobby]
   * [UserGuide blueCFD-SingleCore User Guide]
   * [CompilingOpenFOAM Compiling OpenFOAM]
     * [Packages4Compiling Packages for Compiling]
     * [CrossCompilingOpenFOAM20 Cross-compiling OpenFOAM 2.0]
   * [IssueTracker Issue Tracker]
   * [Disclaimer Disclaimer, Legal and Trade marks]
-  * [WikiLobby Lobby]
