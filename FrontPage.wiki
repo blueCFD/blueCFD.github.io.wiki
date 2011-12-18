@@ -2,9 +2,9 @@
 #labels Deprecated
 
 = Introduction =
-[http://www.bluecape.com.pt blueCAPE Lda] is responsible for [http://www.bluecape.com.pt/blueCFD blueCFD], [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] and this version of cross-compiled OpenFOAM®.
+[http://www.bluecape.com.pt blueCAPE Lda] is responsible for [http://www.bluecape.com.pt/blueCFD blueCFD], [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] and this version of cross-compiled [http://www.openfoam.org OpenFOAM]®.
 
-[http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] is a subset of [http://www.bluecape.com.pt/blueCFD blueCFD], providing the same high quality cross-compiled build version of OpenFOAM® for Windows XP/Vista/7 (32 and 64bit) as in [http://www.bluecape.com.pt/blueCFD blueCFD], with some additional tweaks, executables and scripts, in order to maintain usability under a Windows environment. [http://www.paraview.org ParaView] is also integrated automatically. [http://www.mingw.org/wiki/msys MSys] and MPI support are not provided. An [IssueTracker Issue Tracker] is provided for the [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] project, providing only support for bugs found with the software installed with the blueCFD-!SingleCore installers and the code provided in the project repositories.
+[http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] is a subset of [http://www.bluecape.com.pt/blueCFD blueCFD], providing the same high quality cross-compiled build version of [http://www.openfoam.org OpenFOAM]® for Windows XP/Vista/7 (32 and 64bit) as in [http://www.bluecape.com.pt/blueCFD blueCFD], with some additional tweaks, executables and scripts, in order to maintain usability under a Windows environment. [http://www.paraview.org ParaView] is also integrated automatically. [http://www.mingw.org/wiki/msys MSys] and MPI support are not provided. An [IssueTracker Issue Tracker] is provided for the [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] project, providing only support for bugs found with the software installed with the blueCFD-!SingleCore installers and the code provided in the project repositories.
 
 Currently, not all applications available in [http://www.bluecape.com.pt/blueCFD blueCFD] and [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] have been tested. It is still a work in progress.
 
@@ -13,4 +13,6 @@ This offering is not approved or endorsed by the companies and people that own t
 = Getting started =
 Read the [UserGuide blueCFD-SingleCore User Guide] for learning how to install and start to use blueCFD-!SingleCore.
 
-Follow blueCAPE on Twitter [http://twitter.com/bluecapept @bluecapept] for short news reports about [http://www.bluecape.com.pt/blueCFD blueCFD], [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] and other offerings.
+Head to the [WikiLobby Lobby] for more directions and instructions!
+
+Follow [http://www.bluecape.com.pt blueCAPE] on Twitter [http://twitter.com/bluecapept @bluecapept] for short news reports about [http://www.bluecape.com.pt/blueCFD blueCFD], [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] and other offerings.
