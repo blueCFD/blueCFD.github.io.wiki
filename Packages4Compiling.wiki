@@ -1,0 +1,17 @@
+#summary Long list of packages necessary for (cross-)compiling in Linux
+#sidebar SideBar
+
+= Table of Contents =
+<wiki:toc max_depth="4" />
+
+<br/>
+= Introduction =
+
+This is a _long_ list of (unofficial, see [Disclaimer]) instructions of which packages are necessary to be installed in each documented Linux/POSIX versions and architectures. Check the the [#Table_of_Contents Table of Contents] at the top of this page to see all of the list that exist here.
+
+<br/>
+= Ubuntu =
+
+== Ubuntu 10.04 ==
+
+== Ubuntu 11.10 ==
