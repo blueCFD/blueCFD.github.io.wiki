@@ -1,0 +1,15 @@
+#summary List of available instructions for (unofficially) (cross-)compiling OpenFOAM
+
+= Introduction =
+
+This is the front-page for the lists of (unofficial, see [Disclaimer]) instructions available on this project for compiling and cross-compiling OpenFOAM in Linux and other POSIX systems.
+
+= Instructions =
+In the page [Packages4Compiling Packages for Compiling] you'll find a _long_ list of packages necessary for (cross-)compiling OpenFOAM.
+
+More instructions are yet to be written, but here can already be found:
+  * [CrossCompilingOpenFOAM20 Cross-compiling OpenFOAM 2.0]
+
+Older instructions for cross-compiling are available at [http://openfoamwiki.net openfoamwiki.net], in the following pages:
+ * [http://openfoamwiki.net/index.php/Tip_Cross_Compiling_OpenFOAM_in_Linux_For_Windows_with_MinGW Tip Cross Compiling OpenFOAM in Linux For Windows with MinGW].
+ * [http://openfoamwiki.net/index.php/Tip_Using_Cygwin_for_cross-compiling_OpenFOAM Tip Using Cygwin for cross-compiling OpenFOAM]
