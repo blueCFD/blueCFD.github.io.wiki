@@ -27,7 +27,7 @@ Intrigued about the differences between the two projects? Here is a summary list
 <th> [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] </th>
 <th> [http://www.bluecape.com.pt/blueCFD blueCFD] </th>
 <tr>
-<td> Install and run OpenFOAM® on Windows<br>(Unofficially, see Disclaimer) 
+<td> Install and run OpenFOAM® on Windows<br>(Unofficially, see [Disclaimer]) 
 <td align="center"> Yes 
 <td align="center"> Yes 
 <tr>
@@ -47,11 +47,11 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
-<td> ParaView integrated on installation 
+<td> !ParaView integrated on installation 
 <td align="center"> Yes 
 <td align="center"> Yes 
 <tr>
-<td> Code Documentation browser 
+<td> Code Documentation browser
 <td align="center"> Yes 
 <td align="center"> Yes 
 <tr>
@@ -71,7 +71,7 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
-<td> Adapted code and binaries from contributions made for OpenFOAM®:<br>swak4Foam, PyFoam, etc 
+<td> Adapted code and binaries from contributions made for OpenFOAM®:<br>[ swak4Foam], [ PyFoam], etc 
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
@@ -87,11 +87,11 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> *Limited* <br> (see [IssueTracker Issue Tracker]) 
 <td align="center"> Yes <br> (via email) 
 <tr>
-<td> Help and support getting started 
+<td> Help and support
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
-<td> Dedicated help and support getting started in Japan and Asia by [http://www.inntech.co.jp InnTech]
+<td> Dedicated help and support in Japan by [http://www.inntech.co.jp InnTech]
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
