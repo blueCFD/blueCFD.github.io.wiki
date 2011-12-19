@@ -21,7 +21,7 @@ Follow [http://www.bluecape.com.pt blueCAPE] on Twitter [http://twitter.com/blue
 = blueCFD-!SingleCore vs blueCFD =
 Intrigued about the differences between the two projects? Here is a summary list of features for the two of them:
 
-<table><tbody>
+<table border="1" title="blueCFD-SingleCore vs blueCFD"><tbody>
 <tr>
 <th> Feature </th>
 <th> [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] </th>
@@ -32,7 +32,7 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> Yes 
 <tr>
 <td> MPI functionality: Open-MPI, MPICH2 and MS-MPI 
-<td align="center"> no 
+<td align="center"> *No* 
 <td align="center"> Yes 
 <tr>
 <td> Modified OpenFOAM® source code 
@@ -44,7 +44,7 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> Yes 
 <tr>
 <td> Help for following those instructions 
-<td align="center"> no 
+<td align="center"> *No*
 <td align="center"> Yes 
 <tr>
 <td> ParaView integrated on installation 
@@ -56,38 +56,42 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> Yes 
 <tr>
 <td> MSys (Linux like shell) 
-<td align="center"> no 
+<td align="center"> *No*
 <td align="center"> Yes 
 <tr>
 <td> Run-time Code Compilation (<tt>#codeStream</tt>) 
-<td align="center"> no 
+<td align="center"> *No*
 <td align="center"> Yes 
 <tr>
 <td> Build custom code directly on Windows 
-<td align="center"> no 
+<td align="center"> *No*
 <td align="center"> Yes 
 <tr>
 <td> Third-party software integration:<br>Discretizer, Notepad2, GDB, etc 
-<td align="center"> no 
+<td align="center"> *No*
 <td align="center"> Yes 
 <tr>
 <td> Adapted code and binaries from contributions made for OpenFOAM®:<br>swak4Foam, PyFoam, etc 
-<td align="center"> no 
+<td align="center"> *No*
 <td align="center"> Yes 
 <tr>
-<td> Basic documentation 
+<td> Basic documentation: [UserGuide blueCFD-SingleCore User Guide]
 <td align="center"> Yes 
 <td align="center"> Yes 
 <tr>
-<td> Extended documentation 
-<td align="center"> no 
+<td> Extended documentation: <br> User Guide, Developer Guide and !ThirdParty User Guide
+<td align="center"> *No*
 <td align="center"> Yes 
 <tr>
 <td> Bug report and fixing 
-<td align="center"> limited <br> (see [IssueTracker Issue Tracker]) 
+<td align="center"> *Limited* <br> (see [IssueTracker Issue Tracker]) 
 <td align="center"> Yes <br> (via email) 
 <tr>
 <td> Help and support getting started 
-<td align="center"> no 
+<td align="center"> *No*
+<td align="center"> Yes 
+<tr>
+<td> Dedicated help and support getting started in Japan and Asia by [http://www.inntech.co.jp InnTech]
+<td align="center"> *No*
 <td align="center"> Yes 
 <tr>
