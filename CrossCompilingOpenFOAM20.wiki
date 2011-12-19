@@ -1,4 +1,5 @@
 #summary Cross-compiling OpenFOAM 2.0 in Linux for Windows
+#labels TODO
 #sidebar SideBar
 
 <wiki:toc max_depth="3" />
@@ -7,7 +8,8 @@
 
 Here will be placed the instructions for Cross-Compiling OpenFOAM 2.0 in Linux for Windows.
 
+Unfortunately, due to time constraints, the task of _filling_ this page has been postponed until time and funding is available.
 
-= Details =
+Please refer to the old instructions available at [http://openfoamwiki.net openfoamwiki.net]: [http://openfoamwiki.net/index.php/Tip_Cross_Compiling_OpenFOAM_in_Linux_For_Windows_with_MinGW Tip Cross Compiling OpenFOAM in Linux For Windows with MinGW]
 
-*TODO*
+If you have the time, feel free to document the steps yourself at [http://openfoamwiki.net/index.php/Tip_Cross_Compiling_OpenFOAM_in_Linux_For_Windows_with_MinGW that wiki page]. If you are willing to fund this effort, please contact [http://www.bluecape.com.pt blueCAPE Lda].
