@@ -39,11 +39,7 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> Yes 
 <td align="center"> Yes 
 <tr>
-<td> Instructions for compiling the modified source code 
-<td align="center"> Yes 
-<td align="center"> Yes 
-<tr>
-<td> Help for following those instructions 
+<td> Instructions and support for compiling the modified source code 
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
