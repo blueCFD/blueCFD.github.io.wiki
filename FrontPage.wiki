@@ -16,8 +16,10 @@ Read the [UserGuide blueCFD-SingleCore User Guide] for learning how to install a
 Head to the [WikiLobby Lobby] for more directions and instructions!
 
 Follow [http://www.bluecape.com.pt blueCAPE] on Twitter [http://twitter.com/bluecapept @bluecapept] for short news reports about [http://www.bluecape.com.pt/blueCFD blueCFD], [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] and other offerings.
-<br/>
 
+Contact [http://www.bluecape.com.pt blueCAPE Lda] if you wish to help, support or donate to the [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] project.
+
+<br/>
 = blueCFD-!SingleCore vs blueCFD =
 Intrigued about the differences between the two projects? Here is a summary list of features for the two of them:
 
