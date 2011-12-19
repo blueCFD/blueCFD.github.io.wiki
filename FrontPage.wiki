@@ -71,7 +71,7 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
-<td> Adapted code and binaries from contributions made for OpenFOAM®:<br>[ swak4Foam], [ PyFoam], etc 
+<td> Adapted code and binaries from contributions made for OpenFOAM®:<br>[http://openfoamwiki.net/index.php/Contrib/swak4Foam swak4Foam], [http://openfoamwiki.net/index.php/Contrib_PyFoam PyFoam], etc 
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
