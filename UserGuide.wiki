@@ -147,9 +147,9 @@ set FOAM_STACKTRACE_DISABLE=1
 
 ==== Adding/Modifying Environment Variables ====
 There are 3 main files that have relevant environment variables, all defined for the core OpenFOAM functionality:
-* `OpenFOAM-2.0/etc/bashrc` - Has the base OpenFOAM environment variables for usage in Linux, Cygwin and MSys.
-* `OpenFOAM-2.0/etc/config/settings.sh` - Has additional settings for the OpenFOAM environment variables for usage in Linux, Cygwin and MSys.
-* `OpenFOAM-2.0\etc\batchrc.bat` - Has a subset of the environment variables from the previous two files, for usage in the Windows Command Line (CMD).
+  * `OpenFOAM-2.0/etc/bashrc` - Has the base OpenFOAM environment variables for usage in Linux, Cygwin and MSys.
+  * `OpenFOAM-2.0/etc/config/settings.sh` - Has additional settings for the OpenFOAM environment variables for usage in Linux, Cygwin and MSys.
+  * `OpenFOAM-2.0\etc\batchrc.bat` - Has a subset of the environment variables from the previous two files, for usage in the Windows Command Line (CMD).
 
 There is also an accessory folder for dynamically updating and loading additional variables for usage with blueCFD-!SingleCore's installation structure. This folder is `OpenFOAM-2.0/etc/config.d/`, where files with the extension `.bat` are loaded in CMD.
 There you'll find several files, depending on the installation options. It's left to the reader to investigate how these can be modified and/or created for extending one's needs.
