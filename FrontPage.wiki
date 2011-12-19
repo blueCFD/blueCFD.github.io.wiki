@@ -47,10 +47,6 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
-<td> !ParaView integrated on installation 
-<td align="center"> Yes 
-<td align="center"> Yes 
-<tr>
 <td> Code Documentation browser
 <td align="center"> Yes 
 <td align="center"> Yes 
@@ -67,11 +63,39 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
-<td> Third-party software integration:<br>Discretizer, Notepad2, GDB, etc 
+<td> Automatic third-party software integration:
+<td align="center"> 
+<td align="center"> 
+<tr>
+<td align="center"> Discretizer
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
-<td> Adapted code and binaries from contributions made for OpenFOAM®:<br>[http://openfoamwiki.net/index.php/Contrib/swak4Foam swak4Foam], [http://openfoamwiki.net/index.php/Contrib_PyFoam PyFoam], etc 
+<td align="center"> Gnuplot
+<td align="center"> *No*
+<td align="center"> Yes 
+<tr>
+<td align="center"> GDB (GNU Debugger)
+<td align="center"> *No*
+<td align="center"> Yes 
+<tr>
+<td align="center"> Python
+<td align="center"> *No*
+<td align="center"> Yes 
+<tr>
+<td align="center"> Notepad2
+<td align="center"> *No*
+<td align="center"> Yes 
+<tr>
+<td> Adapted public contributions made for OpenFOAM®:
+<td align="center">
+<td align="center">
+<tr>
+<td align="center"> [http://openfoamwiki.net/index.php/Contrib/swak4Foam swak4Foam]
+<td align="center"> *No*
+<td align="center"> Yes 
+<tr>
+<td align="center"> [http://openfoamwiki.net/index.php/Contrib_PyFoam PyFoam]
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
