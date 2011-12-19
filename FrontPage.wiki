@@ -90,4 +90,4 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td> Help and support getting started 
 <td align="center"> no 
 <td align="center"> Yes 
-<table>
+<tr>
