@@ -4,5 +4,6 @@
   * [CompilingOpenFOAM Compiling OpenFOAM]
     * [Packages4Compiling Packages for Compiling]
     * [CrossCompilingOpenFOAM20 Cross-compiling OpenFOAM 2.0]
-  * [IssueTracker?tm=3 Issue Tracker]
+  * [KnownWorkingTutorials Tutorials that work]
+  * [IssueTracker Issue Tracker]
   * [Disclaimer Disclaimer, Legal and Trade marks]
