@@ -1,5 +1,4 @@
 #summary Long list of known working tutorials
-#labels TODO
 #sidebar SideBar
 
 = Table of Contents =
@@ -12,23 +11,23 @@ This page is dedicated to tracking the tutorial cases that are known to be worki
 
 For older versions of blueCFD, please refer to the following page: [http://joomla.bluecape.com.pt/index.php?option=com_mamblog&Itemid=43&task=show&action=view&id=44 blueCFD - Working tutorials and applications]
 
-*Warning*: the tutorials deemed OK here might not have been fully tested nor compared with the results given by the Linux versions. If have found that the lists presented here do not reflect your findings, please use the dedicated [IssueTracker Issue Tracker] for reporting your findings!
+*Warning*: the tutorials deemed *OK* here might not have been fully tested nor compared with the results given by the Linux versions. If you have found that the lists presented here do not reflect your findings, please use the dedicated [IssueTracker Issue Tracker] for reporting your findings!
 
 = Legend =
- * *OK* - The case was deemed to be running after it was executed for at least 4-5 minutes per solver.
+ * *OK* - The case was deemed to be running after it was executed for at least 4-5 minutes per solver. Mesh generation and conversion were catalogued as _working_.
  * *NOT* - The opposite of *OK*.
- * *XC* - The tutorial requires binaries to be compiled, either cross-compiled or with the `Development` option installed in blueCFD.
+ * *XC* - The tutorial requires binaries to be compiled, either cross-compiled or with the `Development` option installed in blueCFD. This includes `#codeStream`.
 
 <br/>
 = blueCFD 2.0 =
-The version of OpenFOAM 2.0.x referred to here is from November 28th, 2011, running on a machine with Linux.
 
-== blueCFD and blueCFD-SingleCore 2.0-1 ==
+== blueCFD and blueCFD-!SingleCore 2.0-1 ==
+The version of OpenFOAM 2.0.x referred to here is from November 28th, 2011, running on a machine with Linux.
 
 || *Tutorial relative path* || blueCFD 2.0-1 || OpenFOAM 2.0.x ||
 || `DNS/dnsFoam/boxTurb16` || OK || OK ||
 || `basic/laplacianFoam/flange` || OK || OK ||
-|| `basic/potentialFoam/cylinder` || OK || OK ||
+|| `basic/potentialFoam/cylinder` || XC OK || OK ||
 || `basic/potentialFoam/pitzDaily` || OK || OK ||
 || `basic/scalarTransportFoam/pitzDaily` || OK || OK ||
 || `combustion/PDRFoam/flamePropagationWithObstacles` || OK || OK ||
@@ -126,7 +125,7 @@ The version of OpenFOAM 2.0.x referred to here is from November 28th, 2011, runn
 || `multiphase/interDyMFoam/ras/sloshingTank2D3DoF` || OK || OK ||
 || `multiphase/interDyMFoam/ras/sloshingTank3D` || OK || OK ||
 || `multiphase/interDyMFoam/ras/sloshingTank3D3DoF` || OK || OK ||
-|| `multiphase/interDyMFoam/ras/sloshingTank3D6DoF` || OK || OK ||
+|| `multiphase/interDyMFoam/ras/sloshingTank3D6DoF` || XC OK || OK ||
 || `multiphase/interDyMFoam/ras/testTubeMixer` || OK || OK ||
 || `multiphase/interFoam/les/nozzleFlow2D` || OK || OK ||
 || `multiphase/interMixingFoam/laminar/damBreak` || OK || OK ||
@@ -141,24 +140,12 @@ The version of OpenFOAM 2.0.x referred to here is from November 28th, 2011, runn
 || `multiphase/twoPhaseEulerFoam/bubbleColumn` || OK || OK ||
 || `stressAnalysis/solidDisplacementFoam/plateHole` || OK || OK ||
 || `stressAnalysis/solidEquilibriumDisplacementFoam/beamEndLoad` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/DCPP` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/FENE-CR` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/FENE-P` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/Feta-PTT` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/Giesekus` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/Leonov` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/Oldroyd-B` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/PTT-Exponential` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/PTT-Linear` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/S-MDCPP` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/WhiteMetzner/CarreauYasuda` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/XPP_DE` || OK || OK ||
-|| `viscoelastic/viscoelasticFluidFoam/XPP_SE` || OK || OK ||
 
 (1) This was no longer working due to a bug report: [http://www.openfoam.com/mantisbt/view.php?id=327#c776]
 
 <br>
 == blueCFD 2.0-1 only ==
+The version of OpenFOAM 2.0.x referred to here is from November 28th, 2011, running on a machine with Linux.
 
 || *Tutorial relative path* || blueCFD 2.0-1 || OpenFOAM 2.0.x ||
 || `combustion/fireFoam/les/oppositeBurningPanels` || OK || OK ||
