@@ -38,7 +38,7 @@ The version of OpenFOAM 2.0.x referred to here is from November 28th, 2011, runn
 || `combustion/chemFoam/h2` || OK || OK ||
 || `combustion/chemFoam/ic8h18` || NOT (1) || NOT (1) ||
 || `combustion/chemFoam/nc7h16` || NOT (1) || NOT (1) ||
-|| `combustion/dieselFoam/aachenBomb` || OK || OK ||
+|| `combustion/dieselFoam/aachenBomb` || NOT (1) || NOT (1) ||
 || `combustion/engineFoam/kivaTest` || OK || OK ||
 || `combustion/fireFoam/les/smallPoolFire2D` || OK || OK ||
 || `combustion/reactingFoam/ras/counterFlowFlame2D` || OK || OK ||
