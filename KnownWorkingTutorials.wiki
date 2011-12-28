@@ -11,7 +11,10 @@ This page is dedicated to tracking the tutorial cases that are known to be worki
 
 For older versions of blueCFD, please refer to the following page: [http://joomla.bluecape.com.pt/index.php?option=com_mamblog&Itemid=43&task=show&action=view&id=44 blueCFD - Working tutorials and applications]
 
-*Warning*: the tutorials deemed *OK* here might not have been fully tested nor compared with the results given by the Linux versions. If you have found that the lists presented here do not reflect your findings, please use the dedicated [IssueTracker Issue Tracker] for reporting your findings!
+*Warning*:
+ * The tutorials deemed *OK* here might not have been fully tested nor compared with the results given by the Linux versions.
+ * When not specified otherwise, these results are for `Double Precision` only. There are several tutorials that will not work in `Single Precision` and these are not _very well_ supported. An old example: [http://www.openfoam.com/mantisbt/view.php?id=116]
+ * If you have found that the lists presented here do not reflect your findings, please use the dedicated [IssueTracker Issue Tracker] for reporting your findings!
 
 = Legend =
  * *OK* - The case was deemed to be running after it was executed for at least 4-5 minutes per solver. Mesh generation and conversion were catalogued as _working_.
