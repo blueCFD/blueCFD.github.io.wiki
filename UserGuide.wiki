@@ -114,7 +114,7 @@ Windows Notepad is not capable of handling text files saved in Linux. This is be
 Therefore, we at [http://www.bluecape.com.pt blueCAPE] suggest users to use [http://www.flos-freeware.ch/notepad2.html Notepad2] since it's one of the closest text editors to Windows Notepad as well as carrying very nice features with it.
 
 === Installing Notepad2 manually ===
-If you wish to install it manually (or have already installed it), you can also associate !Notepad2 to every file, making it available from the right-click menu on Windows !Explorer. For that, create a file named something like `autoregNotepad.reg` and put inside it the following code:
+If you wish to install it manually (or have already installed it), you can also associate Notepad2 to every file, making it available from the right-click menu on Windows Explorer. For that, create a file named something like `autoregNotepad.reg` and put inside it the following code:
 {{{
 Windows Registry Editor Version 5.00
 
