@@ -64,6 +64,10 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> 
 <td align="center"> 
 <tr>
+<td align="center"> ParaView
+<td align="center"> *No*
+<td align="center"> Yes 
+<tr>
 <td align="center"> Discretizer
 <td align="center"> *No*
 <td align="center"> Yes 
@@ -84,6 +88,18 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
+<td align="center"> enGrid
+<td align="center"> *No*
+<td align="center"> Yes 
+<tr>
+<td align="center"> Blender
+<td align="center"> *No*
+<td align="center"> Yes 
+<tr>
+<td align="center"> CMake
+<td align="center"> *No*
+<td align="center"> Yes 
+<tr>
 <td> Adapted public contributions made for OpenFOAM®:
 <td align="center">
 <td align="center">
@@ -93,6 +109,10 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> Yes 
 <tr>
 <td align="center"> [http://openfoamwiki.net/index.php/Contrib_PyFoam PyFoam]
+<td align="center"> *No*
+<td align="center"> Yes 
+<tr>
+<td align="center"> Code excerpts from [http://www.extend-project.de Project Extend's] [http://openfoam-extend.git.sourceforge.net/git/gitweb.cgi?p=openfoam-extend/OpenFOAM-1.6-ext 1.6-ext]
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
