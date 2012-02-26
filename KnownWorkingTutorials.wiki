@@ -195,10 +195,10 @@ The version of OpenFOAM 2.1.x referred to here is from February 24th, 2012, runn
 = blueCFD 2.0 =
 
 == blueCFD and blueCFD-!SingleCore 2.0-2 ==
-The list is the same as the one for [#blueCFD and blueCFD-!SingleCore 2.0-1]
+The list is the same as the one for [#blueCFD_and_blueCFD-SingleCore_2.0-1 blueCFD and blueCFD-!SingleCore 2.0-1]
 
 == blueCFD 2.0-2 only ==
-The list is the same as the one for [#blueCFD 2.0-1 only]
+The list is the same as the one for [#blueCFD_2.0-1_only blueCFD 2.0-1 only]
 
 == blueCFD and blueCFD-!SingleCore 2.0-1 ==
 The version of OpenFOAM 2.0.x referred to here is from November 28th, 2011, running on a machine with Linux.
