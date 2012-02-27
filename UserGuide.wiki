@@ -47,7 +47,7 @@ Here is what each option entails:
     # After choosing the installation mode (or custom options), you'll be presented with the list of options chosen to be installed.
     # When using the downloadable version of blueCFD-!SingleCore, most of those options will need to download the necessary packages to be installed along with it. In case the download fails, you'll be instructed that a list of files to be downloaded is provided on the respective downloads folder. Please download them manually in case the installer cannot download them on its own.
 
-== ParaView ==
+== !ParaView ==
 ParaView has to be installed manually:
  # Download ParaView from here: http://www.paraview.org/
  # Install it wherever you want to.
