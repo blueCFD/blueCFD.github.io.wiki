@@ -1,0 +1,18 @@
+#summary List of run times achieved with blueCFD and blueCFD-SingleCore
+#sidebar SideBar
+
+= Table of Contents =
+<wiki:toc max_depth="4" />
+
+= Introduction =
+This page gathers links for run times achieved with blueCFD and with OpenFOAM, in order to keep registered the evolution of performance of blueCFD over time.
+
+Keep in mind that most of the results linked from here are only indicative of performance; they do not attempt to prove anything in specific, since the tests conducted have not been made with the statistical requirements for them to be used as official proof of performance.
+
+= Run Times =
+ * [Runtimes202_211 Brief report of run times with 2.0-2 and 2.1-1]
+
+= Old Run Times =
+These links are provided here as reference for older builds of blueCFD:
+ * [http://joomla.bluecape.com.pt/index.php?option=com_content&task=view&id=47&Itemid=62 blueCFD 1.7-1 motorBike - Run Times]
+ * [http://joomla.bluecape.com.pt/index.php?option=com_content&task=view&id=40&Itemid=62 blueCFD 1.6-1 motorBike - Run Times]
