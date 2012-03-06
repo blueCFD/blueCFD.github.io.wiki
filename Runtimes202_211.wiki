@@ -64,6 +64,8 @@ Analysis of results on Tables 1 to 4:
 || snappyHexMesh total run time || 102 || 161 || 120 || 80 || 161 ||
 || simpleFoam total run time || 379 || 480 || 405 || 328 || 413 ||
 
+<br />
+
 = Full list of tests and results =
 == openSUSE 12.1 x86_64 ==
 
