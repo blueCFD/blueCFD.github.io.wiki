@@ -23,7 +23,7 @@ Details to taking into account about these results:
  * The builds of OpenFOAM and blueCFD have not been fully optimized for the machine used. These builds have been done with the default settings, which means that the performance should be similar on other CPU architectures, such as the ones produced by AMD and Via.
  * The ratio of cells per core has not been optimized to fully take advantage of the available computation resources.
 
-h1. Summary of results
+= Summary of results =
 
 Analysis of results on Tables 1 to 4:
  * blueCFD on Windows isn't always a better performer than OpenFOAM in a Linux VM (Windows host), when VT is enabled.
@@ -59,8 +59,8 @@ Table 4 - Parallel runs with 4 cores, single machine with OpenFOAM 2.1.x:
 || snappyHexMesh total run time || 102 || 161 || 120 || 80 || 161 ||
 || simpleFoam total run time || 379 || 480 || 405 || 328 || 413 ||
 
-h1. Full list of tests and results
-h2. openSUSE 12.1 x86_64
+= Full list of tests and results =
+== openSUSE 12.1 x86_64 ==
 
 2.0.x x86_64:
 || Solver timings || 1 core(s) || 2 core(s) || 4 core(s) || 8 core(s) ||
@@ -86,7 +86,7 @@ h2. openSUSE 12.1 x86_64
 || snappyHexMesh total run time || 318 || 205 || 102 || 96.1 ||
 || simpleFoam total run time || 896 || 525 || 379 || 350 ||
 
-h2. Windows 7 x64 Ultimate
+== Windows 7 x64 Ultimate ==
 
 2.0-2 64bit:
 || Solver timings || 1 core(s) || 2 core(s) || 4 core(s) || 8 core(s) ||
@@ -112,7 +112,7 @@ h2. Windows 7 x64 Ultimate
 || snappyHexMesh total run time || 296 || 200 || 161 || 129 ||
 || simpleFoam total run time || 1066 || 588 || 480 || 410 ||
 
-h2. Ubuntu 10.04 i686 VM
+== Ubuntu 10.04 i686 VM ==
 
 2.0.x i686:
 || Solver timings || 1 core(s) || 2 core(s) || 4 core(s) || 8 core(s) ||
