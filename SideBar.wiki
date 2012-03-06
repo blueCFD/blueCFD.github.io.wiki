@@ -6,6 +6,6 @@
     * [CrossCompilingOpenFOAM20 Cross-compiling OpenFOAM]
   * [KnownWorkingTutorials Tutorials that work]
   * [Runtimes Run times]
-  ** [Runtimes202_211 Run times of 2.0-2 and 2.1-1]
+    * [Runtimes202_211 Run times of 2.0-2 and 2.1-1]
   * [IssueTracker Issue Tracker]
   * [Disclaimer Disclaimer, Legal and Trade marks]
