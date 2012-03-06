@@ -32,28 +32,33 @@ Analysis of results on Tables 1 to 4:
  * blueCFD 64bit on Windows can catchup with OpenFOAM 32bit on Linux.
  * blueCFD file system operations on Windows are slower than OpenFOAM's on Linux.
 
-Conclusion: blueCFD is clearly a good choice if the user has to use Windows, specially if post-processing is taken into account.
+*Conclusion*: blueCFD is clearly a good choice if the user has to use Windows, specially if post-processing is taken into account.
 
-Table 1 - Sequential runs with OpenFOAM 2.0.x:
+<br>
+
+*Table 1* - Sequential runs with OpenFOAM 2.0.x:
 
 || Solver timings || 2.0.x i686 || 2.0-2 32bit || 2.0.x i686 VM || 2.0.x x86_64 || 2.0-2 64bit ||
 || snappyHexMesh write times || 9.83, 14.99, 168 || 14.527, 20.883, 169 || 10.14, 15.51, 156 || 7.42, 12.22, 153 || 13.303, 19.435, 150 ||
 || snappyHexMesh total run time || 254 || 289 || 247 || 219 || 254 ||
 || simpleFoam total run time || 883 || 1065 || 1170 || 677 || 958 ||
 
-Table 2 - Sequential runs with OpenFOAM 2.1.x:
+<br>
+*Table 2* - Sequential runs with OpenFOAM 2.1.x:
 || Solver timings || 2.1.x i686 || 2.1-1 32bit || 2.1.x i686 VM || 2.1.x x86_64 || 2.1-1 64bit ||
 || snappyHexMesh write times || 10.79, 15.81, 229 || 15.959, 21.855, 184 || 11.19, 17.86, 194 || 8.15, 11.9, 148 || 14.414, 19.407, 179 ||
 || snappyHexMesh total run time || 318 || 296 || 291 || 217 || 277 ||
 || simpleFoam total run time || 896 || 1066 || 1199 || 685 || 962 ||
 
-Table 3 - Parallel runs with 4 cores, single machine with OpenFOAM 2.0.x:
+<br>
+*Table 3* - Parallel runs with 4 cores, single machine with OpenFOAM 2.0.x:
 || Solver timings || 2.0.x i686 || 2.0-2 32bit || 2.0.x i686 VM || 2.0.x x86_64 || 2.0-2 64bit ||
 || snappyHexMesh write times || 5.16, 5.29, 70 || 8.985, 8.642, 83.1 || 5.4, 5.56, 64.2 || 4.03, 4.46, 39.4 || 7.629, 5.944, 61.2 ||
 || snappyHexMesh total run time || 118 || 155 || 116 || 75.7 || 123 ||
 || simpleFoam total run time || 363 || 470 || 404 || 329 || 406, ||
 
-Table 4 - Parallel runs with 4 cores, single machine with OpenFOAM 2.1.x:
+<br>
+*Table 4* - Parallel runs with 4 cores, single machine with OpenFOAM 2.1.x:
 || Solver timings || 2.1.x i686 || 2.1-1 32bit || 2.1.x i686 VM || 2.1.x x86_64 || 2.1-1 64bit ||
 || snappyHexMesh write times || 6.1, 5.41, 51.2 || 9.672, 8.892, 84.3 || 5.63, 6.2, 64.4 || 4.5, 4.21, 39.5 || 9.126, 9.282, 84.4 ||
 || snappyHexMesh total run time || 102 || 161 || 120 || 80 || 161 ||
