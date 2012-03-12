@@ -48,10 +48,10 @@ Here is what each option entails:
     # When using the downloadable version of blueCFD-!SingleCore, most of those options will need to download the necessary packages to be installed along with it. In case the download fails, you'll be instructed that a list of files to be downloaded is provided on the respective downloads folder. Please download them manually in case the installer cannot download them on its own.
 
 == !ParaView ==
-ParaView has to be installed manually:
- # Download ParaView from here: http://www.paraview.org/
+!ParaView has to be installed manually:
+ # Download !ParaView from here: http://www.paraview.org/
  # Install it wherever you want to.
- # Go to the blueCFD-SingleCore start menu and pick `Browse blueCFD-SingleCore folder`.
+ # Go to the blueCFD-!SingleCore start menu and pick `Browse blueCFD-SingleCore folder`.
  # Go into the folder `OpenFOAM-*\etc\config.d` and create a file named: `ParaView.bat`
  # Edit that file with Notepad or Notepad2 and place there a line of code similar to the following one:
 {{{
