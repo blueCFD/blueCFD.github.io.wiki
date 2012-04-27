@@ -8,7 +8,7 @@ Table of Contents:
 = Quick Start =
 In case you already are already familiar with the Windows Command Line (CMD), here is a few brief instructions.
 
-To the left you can find the blueCFD-SingleCore installers. Instructions on how to install it and how to use blueCFD-!SingleCore still need to be written, but it should be straight forward:
+To the left you should be able to find the *blueCFD-SingleCore installers*. Summary of instructions on how to install blueCFD-!SingleCore:
  # Download and install blueCFD-!SingleCore. It will in turn download and install the selected options.
  # After installed, a new group named "blueCFD-!SingleCore 2.x" (x=0,1) should be created in your Windows start menu.
    * There you will find links for launching a Windows Command Line for a particular architecture.
