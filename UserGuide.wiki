@@ -90,7 +90,7 @@ Now you can follow the tutorial instructions available at the User Guide (see li
 Things to keep in mind:
   * Under CMD, only a few scripts are made available:
     * `paraFoam.bat` - will launch !ParaView to show your local case. It does not provide the same options as the Linux version of `paraFoam` script.
-    * `gompi.bat` - *does work in blueCFD-!SingleCore*, but if you cross-compile the code yourself, you can type:
+    * `gompi.bat` - does *not* work in *blueCFD-!SingleCore*, but if you cross-compile the code yourself, you can type:
 {{{
 gompi <solver_application> <solver_options>
 }}}
