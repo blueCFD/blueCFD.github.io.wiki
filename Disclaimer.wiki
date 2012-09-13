@@ -6,7 +6,7 @@
 = Disclaimer and Trade marks =
 
 Trademarks:
- * [http://www.openfoam.com OPENFOAM] is a registered trademark of [http://www.openfoam.org SGI Corp].
+ * [http://www.openfoam.org OPENFOAM] is a registered trademark of [http://www.openfoam.com OpenCFD Ltd (ESI Group)].
  * [http://www.paraview.org ParaView] is a registered trademark of [http://www.kitware.com Kitware].
  * [http://www.linuxfoundation.org/ Linux] is a registered trademark of Linus Torvalds.
  * Windows XP, Vista and 7 operating systems are registered trademarks of [http://www.microsoft.com Microsoft].
@@ -14,7 +14,7 @@ Trademarks:
 
 [http://www.bluecape.com.pt blueCAPE Lda] is responsible for [http://www.bluecape.com.pt/blueCFD blueCFD], [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] and this version of cross-compiled OpenFOAM®.
 
-[http://www.bluecape.com.pt blueCAPE Lda] is in no way associated with SGI Corp, nor holds any copyrights over OpenFOAM®. This offering is not approved or endorsed by OpenCFD Limited nor SGI Corp, the producer of the OpenFOAM software and owner of the OPENFOAM® and OpenCFD® trade marks. Also, this offering is not approved or endorsed by [http://www.kitware.com Kitware], the producer of the [http://www.paraview.org ParaView] software and owner of [http://www.paraview.org ParaView] trade marks. Nor does blueCFD have endorsements from any other company, except for blueCFD's provider [http://www.bluecape.com.pt blueCAPE Lda].
+[http://www.bluecape.com.pt blueCAPE Lda] is in no way associated with ESI Group, nor holds any copyrights over OpenFOAM®. This offering is not approved nor endorsed by OpenCFD Limited nor ESI Group, the producer of the OpenFOAM software and owner of the OPENFOAM® and OpenCFD® trade marks. Also, this offering is not approved or endorsed by [http://www.kitware.com Kitware], the producer of the [http://www.paraview.org ParaView] software and owner of [http://www.paraview.org ParaView] trade marks. Nor does blueCFD have endorsements from any other company, except for blueCFD's provider [http://www.bluecape.com.pt blueCAPE Lda].
 
 [http://www.bluecape.com.pt/blueCFD blueCFD] is a service package of a high quality cross-compiled build version of OpenFOAM® for Windows XP/Vista/7 (32 and 64bit), with some additional tweaks, executables and scripts, in order to maintain usability under a Windows environment. It also provides a near Linux experience through [http://www.mingw.org/wiki/msys MSys]. [http://www.paraview.org ParaView] has been compiled natively on Windows, also in 32 and 64bit versions. The `vtkPOpenFOAMReader` is the plug-in already integrated in [http://www.paraview.org ParaView] 3.8 and above, for reading OpenFOAM simulation files, because it offers better support for large files and multi-platform than the original OpenFOAM's plug-in. Open-MPI, MPICH2 and MS-MPI can be used for running OpenFOAM with a multi-core and multi-machine environment.
 
