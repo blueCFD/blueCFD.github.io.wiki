@@ -55,7 +55,7 @@ Here is what each option entails:
  # Go into the folder `OpenFOAM-*\etc\config.d` and create a file named: `ParaView.bat`
  # Edit that file with Notepad or Notepad2 and place there a line of code similar to the following one:
 {{{
-set PATH=%PATH%;C:\Program Files\ParaView 3.12.0
+set PATH=%PATH%;C:\Program Files\ParaView 3.12.0\bin
 }}}
  # Save and close the file `ParaView.bat`.
 
