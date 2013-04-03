@@ -12,5 +12,6 @@
   * *blueCFD-!SingleCore Installers*:
     * [http://code.google.com/p/bluecfd-singlecore/downloads/detail?name=blueCFD-SingleCore-2.1-2-setup.exe blueCFD-SingleCore 2.1-2 installer]
     * [http://code.google.com/p/bluecfd-singlecore/downloads/detail?name=blueCFD-SingleCore-2.1-1-setup.exe blueCFD-SingleCore 2.1-1 installer]
+    * [http://code.google.com/p/bluecfd-singlecore/downloads/detail?name=blueCFD-SingleCore-2.0-2-setup.exe blueCFD-SingleCore 2.0-3 installer]
     * [http://code.google.com/p/bluecfd-singlecore/downloads/detail?name=blueCFD-SingleCore-2.0-2-setup.exe blueCFD-SingleCore 2.0-2 installer]
     * [http://code.google.com/p/bluecfd-singlecore/downloads/detail?name=blueCFD-SingleCore-2.0-1-setup.exe blueCFD-SingleCore 2.0-1 installer]
