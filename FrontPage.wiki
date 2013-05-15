@@ -136,8 +136,4 @@ Intrigued about the differences between the two projects? Here is a summary list
 <td align="center"> *No*
 <td align="center"> Yes 
 <tr>
-<td> Dedicated help and support in Japan by [http://www.inntech.co.jp InnTech]
-<td align="center"> *No*
-<td align="center"> Yes 
-<tr>
 <table>
