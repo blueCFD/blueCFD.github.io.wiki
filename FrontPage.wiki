@@ -2,11 +2,11 @@
 #labels Deprecated
 
 = Introduction =
-[http://www.bluecape.com.pt blueCAPE Lda] is responsible for [http://www.bluecape.com.pt/blueCFD blueCFD]®, [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] and this version of cross-compiled [http://www.openfoam.org OpenFOAM]®.
+[http://www.bluecape.com.pt blueCAPE Lda] is responsible for [http://www.bluecfd.com/Core blueCFD®-Core], [http://code.google.com/p/bluecfd-singlecore/ blueCFD®-SingleCore] and this version of cross-compiled [http://www.openfoam.org OpenFOAM]®.
 
-[http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] is a subset of [http://www.bluecape.com.pt/blueCFD blueCFD], providing the same high quality cross-compiled build version of [http://www.openfoam.org OpenFOAM]® for Windows XP/Vista/7 (32 and 64bit) as in [http://www.bluecape.com.pt/blueCFD blueCFD], with some additional tweaks, executables and scripts, in order to maintain usability under a Windows environment. On the other hand, [http://www.paraview.org ParaView] and [http://www.mingw.org/wiki/msys MSys] are not integrated automatically and MPI support is not provided. An [IssueTracker Issue Tracker] is provided for the [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] project, providing only support for bugs found with the software installed with the blueCFD-!SingleCore installers and the code provided in the project repositories.
+[http://code.google.com/p/bluecfd-singlecore/ blueCFD®-SingleCore] is a subset of [http://www.bluecfd.com/Core blueCFD®-Core], providing the same high quality cross-compiled build version of [http://www.openfoam.org OpenFOAM]® for Windows XP/Vista/7 (32 and 64bit) as in [http://www.bluecfd.com/Core blueCFD®-Core], with some additional tweaks, executables and scripts, in order to maintain usability under a Windows environment. On the other hand, [http://www.paraview.org ParaView] and [http://www.mingw.org/wiki/msys MSys] are not integrated automatically and MPI support is not provided. An [IssueTracker Issue Tracker] is provided for the [http://code.google.com/p/bluecfd-singlecore/ blueCFD®-SingleCore] project, providing only support for bugs found with the software installed with the blueCFD-!SingleCore installers and the code provided in the project repositories.
 
-Currently, not all applications available in [http://www.bluecape.com.pt/blueCFD blueCFD] and [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] have been tested. It is still a work in progress.
+Currently, not all applications available in [http://www.bluecfd.com/Core blueCFD®-Core] and [http://code.google.com/p/bluecfd-singlecore/ blueCFD®-SingleCore] have been tested. It is still a work in progress.
 
 This offering is not approved or endorsed by the companies and people that own the trade marks referred above. For more information about the the licenses and trade marks and other details, please read the *[Disclaimer]* page!
 
@@ -15,18 +15,18 @@ Read the [UserGuide blueCFD-SingleCore User Guide] for learning how to install a
 
 Head to the [WikiLobby Lobby] for more directions and instructions!
 
-Follow [http://www.bluecape.com.pt blueCAPE] on Twitter [http://twitter.com/bluecapept @bluecapept] for short news reports about [http://www.bluecape.com.pt/blueCFD blueCFD], [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] and other offerings.
+Follow [http://www.bluecape.com.pt blueCAPE] on Twitter [http://twitter.com/bluecapept @bluecapept] for short news reports about [http://www.bluecfd.com/Core blueCFD-Core], [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] and other offerings.
 
 Contact [http://www.bluecape.com.pt blueCAPE Lda] if you wish to help, support or donate to the [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] project.
 <hr>
-= blueCFD-!SingleCore vs blueCFD =
+= blueCFD-!SingleCore vs blueCFD-Core =
 Intrigued about the differences between the two projects? Here is a summary list of features for the two of them:
 
-<table border="1" title="blueCFD-SingleCore vs blueCFD"><tbody>
+<table border="1" title="blueCFD-SingleCore vs blueCFD-Core"><tbody>
 <tr>
 <th> Feature </th>
 <th> [http://code.google.com/p/bluecfd-singlecore/ blueCFD-SingleCore] </th>
-<th> [http://www.bluecape.com.pt/blueCFD blueCFD] </th>
+<th> [http://www.bluecfd.com/Core blueCFD-Core] </th>
 <tr>
 <td> Install and run OpenFOAM® on Windows<br>(Unofficially, see [Disclaimer]) 
 <td align="center"> Yes 
