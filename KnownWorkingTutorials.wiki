@@ -23,9 +23,188 @@ For older versions of blueCFD-Core, please refer to the following page: [http://
 
 <br/>
 = blueCFD-Core 2.3 =
-Note: 
+*Notes*:
+ * blueCFD-SingleCore 2.3-1 ended up not being released, due to insufficient time to do it all. This will be resolved when 2.3-2 is released.
+ * OpenFOAM 2.3.x for blueCFD-Core 2.3-1 is referring to commit `5f2583a17a53`, dated 18th of March 2014.
 
-== blueCFD-Core and blueCFD-!SingleCore 2.1-2 ==
+== blueCFD-Core 2.3-1 - Serial runs ==
+
+|| *Tutorial relative path* || blueCFD 2.3-1 || OpenFOAM 2.3.x ||
+|| `DNS/dnsFoam/boxTurb16` || OK || OK ||
+|| `basic/laplacianFoam/flange` || OK || OK ||
+|| `basic/potentialFoam/cylinder` || OK || OK ||
+|| `basic/potentialFoam/pitzDaily` || OK || OK ||
+|| `basic/scalarTransportFoam/pitzDaily` || OK || OK ||
+|| `combustion/LTSReactingFoam/ras/counterFlowFlame2D` || OK || OK ||
+|| `combustion/PDRFoam/flamePropagationWithObstacles` || OK || OK ||
+|| `combustion/XiFoam/ras` || OK || OK ||
+|| `combustion/chemFoam/gri` || OK || OK ||
+|| `combustion/chemFoam/h2` || OK || OK ||
+|| `combustion/chemFoam/ic8h18` || OK || OK ||
+|| `combustion/chemFoam/nc7h16` || OK || OK ||
+|| `combustion/engineFoam/kivaTest` || OK || OK ||
+|| `combustion/fireFoam/les/flameSpreadWaterSuppressionPanel` || OK || OK ||
+|| `combustion/fireFoam/les/smallPoolFire2D` || OK || OK ||
+|| `combustion/reactingFoam/ras/counterFlowFlame2D` || OK || OK ||
+|| `compressible/rhoCentralFoam/LadenburgJet60psi` || OK || OK ||
+|| `compressible/rhoCentralFoam/biconic25-55Run35` || OK || OK ||
+|| `compressible/rhoCentralFoam/forwardStep` || OK || OK ||
+|| `compressible/rhoCentralFoam/obliqueShock` || OK || OK ||
+|| `compressible/rhoCentralFoam/shockTube` || OK || OK ||
+|| `compressible/rhoCentralFoam/wedge15Ma5` || OK || OK ||
+|| `compressible/rhoLTSPimpleFoam/angledDuct` || OK || OK ||
+|| `compressible/rhoPimpleDyMFoam/annularThermalMixer` || OK || OK ||
+|| `compressible/rhoPimpleFoam/les/pitzDaily` || OK || OK ||
+|| `compressible/rhoPimpleFoam/ras/angledDuct` || OK || OK ||
+|| `compressible/rhoPimpleFoam/ras/cavity` || OK || OK ||
+|| `compressible/rhoPimpleFoam/ras/mixerVessel2D` || OK || OK ||
+|| `compressible/rhoPimplecFoam/angledDuct` || OK || OK ||
+|| `compressible/rhoPorousSimpleFoam/angledDuctExplicit` || OK || OK ||
+|| `compressible/rhoPorousSimpleFoam/angledDuctImplicit` || OK || OK ||
+|| `compressible/rhoSimpleFoam/angledDuctExplicitFixedCoeff` || OK || OK ||
+|| `compressible/rhoSimplecFoam/squareBend` || OK || OK ||
+|| `compressible/sonicFoam/laminar/forwardStep` || OK || OK ||
+|| `compressible/sonicFoam/laminar/shockTube` || OK || OK ||
+|| `compressible/sonicFoam/ras/nacaAirfoil` || OK || OK ||
+|| `compressible/sonicFoam/ras/prism` || OK || OK ||
+|| `compressible/sonicLiquidFoam` || OK || OK ||
+|| `discreteMethods/dsmcFoam/freeSpacePeriodic` || OK || OK ||
+|| `discreteMethods/dsmcFoam/freeSpaceStream` || OK || OK ||
+|| `discreteMethods/molecularDynamics/mdEquilibrationFoam` || OK || OK ||
+|| `electromagnetics/electrostaticFoam/chargedWire` || OK || OK ||
+|| `electromagnetics/mhdFoam/hartmann` || OK || OK ||
+|| `financial/financialFoam/europeanCall` || OK || OK ||
+|| `heatTransfer/buoyantBoussinesqPimpleFoam/hotRoom` || OK || OK ||
+|| `heatTransfer/buoyantBoussinesqSimpleFoam/hotRoom` || OK || OK ||
+|| `heatTransfer/buoyantBoussinesqSimpleFoam/iglooWithFridges` || OK || OK ||
+|| `heatTransfer/buoyantPimpleFoam/hotRoom` || OK || OK ||
+|| `heatTransfer/buoyantSimpleFoam/buoyantCavity` || OK || OK ||
+|| `heatTransfer/buoyantSimpleFoam/circuitBoardCooling` || OK || OK ||
+|| `heatTransfer/buoyantSimpleFoam/externalCoupledCavity` || OK || OK ||
+|| `heatTransfer/buoyantSimpleFoam/hotRadiationRoom` || OK || OK ||
+|| `heatTransfer/buoyantSimpleFoam/hotRadiationRoomFvDOM` || OK || OK ||
+|| `heatTransfer/chtMultiRegionFoam/snappyMultiRegionHeater` || OK || OK ||
+|| `heatTransfer/chtMultiRegionSimpleFoam/heatExchanger` || OK || OK ||
+|| `heatTransfer/chtMultiRegionSimpleFoam/multiRegionHeaterRadiation` || OK || OK ||
+|| `incompressible/SRFPimpleFoam/rotor2D` || OK || OK ||
+|| `incompressible/SRFSimpleFoam/mixer` || OK || OK ||
+|| `incompressible/adjointShapeOptimizationFoam/pitzDaily` || OK || OK ||
+|| `incompressible/boundaryFoam/boundaryLaunderSharma` || OK || OK ||
+|| `incompressible/boundaryFoam/boundaryWallFunctions` || OK || OK ||
+|| `incompressible/boundaryFoam/boundaryWallFunctionsProfile` || OK || OK ||
+|| `incompressible/icoFoam` || OK || OK ||
+|| `incompressible/nonNewtonianIcoFoam/offsetCylinder` || OK || OK ||
+|| `incompressible/pimpleDyMFoam/movingCone` || OK || OK ||
+|| `incompressible/pimpleDyMFoam/oscillatingInletACMI2D` || OK || OK ||
+|| `incompressible/pimpleFoam/TJunction` || OK || OK ||
+|| `incompressible/pimpleFoam/TJunctionFan` || OK || OK ||
+|| `incompressible/pimpleFoam/elipsekkLOmega` || OK || OK ||
+|| `incompressible/pimpleFoam/pitzDaily` || OK || OK ||
+|| `incompressible/pisoFoam/les/pitzDaily` || OK || OK ||
+|| `incompressible/pisoFoam/les/pitzDailyMapped` || OK || OK ||
+|| `incompressible/pisoFoam/ras/cavity` || OK || OK ||
+|| `incompressible/pisoFoam/ras/cavityCoupledU` || OK || OK ||
+|| `incompressible/porousSimpleFoam/angledDuctExplicit` || OK || OK ||
+|| `incompressible/porousSimpleFoam/angledDuctImplicit` || OK || OK ||
+|| `incompressible/porousSimpleFoam/straightDuctImplicit` || OK || OK ||
+|| `incompressible/shallowWaterFoam/squareBump` || OK || OK ||
+|| `incompressible/simpleFoam/airFoil2D` || OK || OK ||
+|| `incompressible/simpleFoam/mixerVessel2D` || OK || OK ||
+|| `incompressible/simpleFoam/pitzDaily` || OK || OK ||
+|| `incompressible/simpleFoam/pitzDailyExptInlet` || OK || OK ||
+|| `lagrangian/DPMFoam/Goldschmidt` || OK || OK ||
+|| `lagrangian/LTSReactingParcelFoam/counterFlowFlame2D` || OK || OK ||
+|| `lagrangian/LTSReactingParcelFoam/verticalChannel` || OK || OK ||
+|| `lagrangian/MPPICFoam/Goldschmidt` || OK || OK ||
+|| `lagrangian/MPPICFoam/column` || OK || OK ||
+|| `lagrangian/MPPICFoam/cyclone` || OK || OK ||
+|| `lagrangian/MPPICFoam/injectionChannel` || OK || OK ||
+|| `lagrangian/coalChemistryFoam/simplifiedSiwek` || OK || OK ||
+|| `lagrangian/reactingParcelFilmFoam/cylinder` || *NOT* || OK ||
+|| `lagrangian/reactingParcelFilmFoam/hotBoxes` || OK || OK ||
+|| `lagrangian/reactingParcelFilmFoam/rivuletPanel` || OK || OK ||
+|| `lagrangian/reactingParcelFilmFoam/splashPanel` || OK || OK ||
+|| `lagrangian/reactingParcelFoam/filter` || OK || OK ||
+|| `lagrangian/reactingParcelFoam/parcelInBox` || OK || OK ||
+|| `lagrangian/reactingParcelFoam/verticalChannel` || OK || OK ||
+|| `lagrangian/simpleReactingParcelFoam/verticalChannel` || OK || OK ||
+|| `lagrangian/sprayFoam/aachenBomb` || OK || OK ||
+|| `mesh/moveDynamicMesh/SnakeRiverCanyon` || OK || OK ||
+|| `mesh/snappyHexMesh` || OK || OK ||
+|| `mesh/foamyHexMesh/blob` || OK || OK ||
+|| `mesh/foamyHexMesh/flange` || OK || OK ||
+|| `mesh/foamyHexMesh/simpleShapes` || OK || OK ||
+|| `mesh/foamyHexMesh/mixerVessel` || OK || OK ||
+|| `mesh/foamyQuadMesh/OpenCFD` || OK || OK ||
+|| `mesh/foamyQuadMesh/jaggedBoundary` || OK || OK ||
+|| `mesh/foamyQuadMesh/square` || OK || OK ||
+|| `multiphase/MRFInterFoam/mixerVessel2D` || OK || OK ||
+|| `multiphase/MRFMultiphaseInterFoam/mixerVessel2D` || OK || OK ||
+|| `multiphase/cavitatingFoam/ras/throttle` || OK || OK ||
+|| `multiphase/compressibleInterDyMFoam/ras/sloshingTank2D` || OK || OK ||
+|| `multiphase/compressibleInterFoam/laminar/depthCharge2D` || OK || OK ||
+|| `multiphase/compressibleMultiphaseInterFoam/laminar/damBreak4phase` || OK || OK ||
+|| `multiphase/driftFluxFoam/ras/dahl` || OK || OK ||
+|| `multiphase/driftFluxFoam/ras/mixerVessel2D` || OK || OK ||
+|| `multiphase/driftFluxFoam/ras/tank3D` || OK || OK ||
+|| `multiphase/interDyMFoam/ras/damBreakWithObstacle` || OK || OK ||
+|| `multiphase/interDyMFoam/ras/floatingObject` || OK || OK ||
+|| `multiphase/interDyMFoam/ras/sloshingTank2D` || OK || OK ||
+|| `multiphase/interDyMFoam/ras/sloshingTank2D3DoF` || OK || OK ||
+|| `multiphase/interDyMFoam/ras/sloshingTank3D` || OK || OK ||
+|| `multiphase/interDyMFoam/ras/sloshingTank3D3DoF` || OK || OK ||
+|| `multiphase/interDyMFoam/ras/sloshingTank3D6DoF` || OK || OK ||
+|| `multiphase/interDyMFoam/ras/testTubeMixer` || OK || OK ||
+|| `multiphase/interFoam/les/nozzleFlow2D` || OK || OK ||
+|| `multiphase/interMixingFoam/laminar/damBreak` || OK || OK ||
+|| `multiphase/interPhaseChangeFoam/cavitatingBullet` || OK || OK ||
+|| `multiphase/multiphaseEulerFoam/bubbleColumn` || OK || OK ||
+|| `multiphase/multiphaseEulerFoam/damBreak4phase` || OK || OK ||
+|| `multiphase/multiphaseEulerFoam/mixerVessel2D` || OK || OK ||
+|| `multiphase/multiphaseInterFoam/laminar/damBreak4phase` || OK || OK ||
+|| `multiphase/potentialFreeSurfaceFoam/oscillatingBox` || OK || OK ||
+|| `multiphase/settlingFoam/ras/dahl` || OK || OK ||
+|| `multiphase/settlingFoam/ras/tank3D` || OK || OK ||
+|| `multiphase/twoLiquidMixingFoam/lockExchange` || OK || OK ||
+|| `multiphase/twoPhaseEulerFoam/LES/bubbleColumn` || OK || OK ||
+|| `multiphase/twoPhaseEulerFoam/RAS/bubbleColumn` || OK || OK ||
+|| `multiphase/twoPhaseEulerFoam/RAS/fluidisedBed` || OK || OK ||
+|| `multiphase/twoPhaseEulerFoam/laminar/bubbleColumn` || OK || OK ||
+|| `multiphase/twoPhaseEulerFoam/laminar/bubbleColumnIATE` || OK || OK ||
+|| `multiphase/twoPhaseEulerFoam/laminar/fluidisedBed` || OK || OK ||
+|| `multiphase/twoPhaseEulerFoam/laminar/mixerVessel2D` || OK || OK ||
+|| `stressAnalysis/solidDisplacementFoam/plateHole` || OK || OK ||
+|| `stressAnalysis/solidEquilibriumDisplacementFoam/beamEndLoad` || OK || OK ||
+
+
+== blueCFD-Core 2.3-1 - Parallel runs ==
+
+|| *Tutorial relative path* || blueCFD 2.3-1 || OpenFOAM 2.3.x ||
+|| `combustion/fireFoam/les/oppositeBurningPanels` || OK || OK ||
+|| `combustion/fireFoam/les/smallPoolFire3D` || OK || OK ||
+|| `discreteMethods/dsmcFoam/supersonicCorner` || OK || OK ||
+|| `discreteMethods/dsmcFoam/wedge15Ma5` || OK || OK ||
+|| `discreteMethods/molecularDynamics/mdFoam/nanoNozzle` || OK || OK ||
+|| `heatTransfer/chtMultiRegionFoam/multiRegionHeater` || OK || OK ||
+|| `incompressible/pimpleDyMFoam/mixerVesselAMI2D` || OK || OK ||
+|| `incompressible/pimpleDyMFoam/propeller` || OK || OK ||
+|| `incompressible/pimpleDyMFoam/wingMotion` || OK || OK ||
+|| `incompressible/pimpleFoam/channel395` || OK || OK ||
+|| `incompressible/simpleFoam/motorBike` || OK || OK ||
+|| `incompressible/simpleFoam/pipeCyclic` || OK || OK ||
+|| `incompressible/simpleFoam/turbineSiting` || OK || OK ||
+|| `lagrangian/icoUncoupledKinematicParcelFoam/hopper` || OK || OK ||
+|| `multiphase/LTSInterFoam/DTCHull` || OK || OK ||
+|| `multiphase/cavitatingFoam/les` || OK || OK ||
+|| `multiphase/compressibleInterFoam/laminar/depthCharge3D` || OK || OK ||
+|| `multiphase/interDyMFoam/ras/DTCHull` || OK || OK ||
+|| `multiphase/interDyMFoam/ras/mixerVesselAMI` || OK || OK ||
+|| `multiphase/interFoam/laminar` || OK || OK ||
+|| `multiphase/interFoam/ras` || OK || OK ||
+|| `multiphase/interPhaseChangeDyMFoam/propeller` || OK || OK ||
+|| `multiphase/multiphaseEulerFoam/damBreak4phaseFine` || OK || OK ||
+|| `multiphase/multiphaseInterFoam/laminar/damBreak4phaseFine` || OK || OK ||
+
 
 <br/>
 = blueCFD-Core 2.1 =
