@@ -9,7 +9,7 @@
 
 This page is dedicated to tracking the tutorial cases that are known to be working on each blueCFD-!Core and blueCFD-!SingleCore version, when compared to the same tutorials using the official [http://www.openfoam.org OpenFOAM] version running on Linux.
 
-For older versions of blueCFD-!Core, please refer to the following page: [http://joomla.bluecape.com.pt/index.php?option=com_mamblog&Itemid=43&task=show&action=view&id=44 blueCFD-!Core - Working tutorials and applications]
+For older versions of blueCFD-!Core, please refer to the following page: [http://joomla.bluecape.com.pt/index.php?option=com_mamblog&Itemid=43&task=show&action=view&id=44 blueCFD-Core - Working tutorials and applications]
 
 *Warning*:
  * The tutorials deemed *OK* here might not have been fully tested nor compared with the results given by the Linux versions.
@@ -22,15 +22,15 @@ For older versions of blueCFD-!Core, please refer to the following page: [http:/
  * *XC* - The tutorial requires binaries to be compiled, either cross-compiled or with the `Development` option installed in blueCFD-!Core. This includes `#codeStream`.
 
 <br/>
-= blueCFD-!Core 2.3 =
+= blueCFD-Core 2.3 =
 Note: 
 
-== blueCFD-!Core and blueCFD-!SingleCore 2.1-2 ==
+== blueCFD-Core and blueCFD-!SingleCore 2.1-2 ==
 
 <br/>
-= blueCFD-!Core 2.1 =
+= blueCFD-Core 2.1 =
 
-== blueCFD-!Core and blueCFD-!SingleCore 2.1-2 ==
+== blueCFD-Core and blueCFD-!SingleCore 2.1-2 ==
 The version of OpenFOAM 2.1.x referred to here is from February 8th, 2013, running on a machine with Ubuntu 10.04 i686.
 
 || *Tutorial relative path* || blueCFD-!Core 2.1-2 || OpenFOAM 2.1.x ||
@@ -165,7 +165,7 @@ The version of OpenFOAM 2.1.x referred to here is from February 8th, 2013, runni
 (3) Works with fix mentioned in the following bug report: [http://www.openfoam.org/mantisbt/view.php?id=738#c1881]
 
 <br>
-== blueCFD-!Core 2.1-2 only ==
+== blueCFD-Core 2.1-2 only ==
 The version of OpenFOAM 2.1.x referred to here is from February 8th, 2013, running on a machine with Ubuntu 10.04 i686.
 
 || *Tutorial relative path* || blueCFD-!Core 2.1-2 || OpenFOAM 2.1.x ||
@@ -191,10 +191,10 @@ The version of OpenFOAM 2.1.x referred to here is from February 8th, 2013, runni
 || `multiphase/multiphaseInterFoam/laminar/damBreak4phaseFine` || OK || OK ||
 
 <br>
-== blueCFD-!Core and blueCFD-!SingleCore 2.1-1 ==
+== blueCFD-Core and blueCFD-!SingleCore 2.1-1 ==
 The version of OpenFOAM 2.1.x referred to here is from February 24th, 2012, running on a machine with Ubuntu 10.04 i686.
 
-|| *Tutorial relative path* || blueCFD-!Core 2.1-1 || OpenFOAM 2.1.x ||
+|| *Tutorial relative path* || blueCFD-Core 2.1-1 || OpenFOAM 2.1.x ||
 || `DNS/dnsFoam/boxTurb16` || OK || OK ||
 || `basic/laplacianFoam/flange` || OK || OK ||
 || `basic/potentialFoam/cylinder` || XC OK || OK ||
@@ -334,7 +334,7 @@ The version of OpenFOAM 2.1.x referred to here is from February 24th, 2012, runn
 || `viscoelastic/viscoelasticFluidFoam/XPP_SE` || OK || OK ||
 
 <br>
-== blueCFD-!Core 2.1-1 only ==
+== blueCFD-Core 2.1-1 only ==
 The version of OpenFOAM 2.1.x referred to here is from February 24th, 2012, running on a machine with Ubuntu 10.04 i686.
 
 || *Tutorial relative path* || blueCFD-!Core 2.1-1 || OpenFOAM 2.1.x ||
@@ -360,21 +360,21 @@ The version of OpenFOAM 2.1.x referred to here is from February 24th, 2012, runn
 || `multiphase/multiphaseInterFoam/laminar/damBreak4phaseFine` || OK || OK ||
 
 <br>
-= blueCFD-!Core 2.0 =
+= blueCFD-Core 2.0 =
 
-== blueCFD-!Core and blueCFD-!SingleCore 2.0-3 ==
+== blueCFD-Core and blueCFD-!SingleCore 2.0-3 ==
 The list is the same as the one for [#blueCFD-Core_and_blueCFD-_SingleCore_2.0-1 blueCFD-Core and blueCFD-SingleCore 2.0-1]
 
-== blueCFD-!Core 2.0-3 only ==
+== blueCFD-Core 2.0-3 only ==
 The list is the same as the one for [#blueCFD-Core_2.0-1_only blueCFD-Core 2.0-1 only]
 
-== blueCFD-!Core and blueCFD-!SingleCore 2.0-2 ==
+== blueCFD-Core and blueCFD-!SingleCore 2.0-2 ==
 The list is the same as the one for [#blueCFD-Core_and_blueCFD-_SingleCore_2.0-1 blueCFD-Core and blueCFD-SingleCore 2.0-1]
 
-== blueCFD-!Core 2.0-2 only ==
-The list is the same as the one for [#blueCFD-Core_2.0-1_only blueCFD-!Core 2.0-1 only]
+== blueCFD-Core 2.0-2 only ==
+The list is the same as the one for [#blueCFD-Core_2.0-1_only blueCFD-Core 2.0-1 only]
 
-== blueCFD-!Core and blueCFD-!SingleCore 2.0-1 ==
+== blueCFD-Core and blueCFD-!SingleCore 2.0-1 ==
 The version of OpenFOAM 2.0.x referred to here is from November 28th, 2011, running on a machine with Linux.
 
 || *Tutorial relative path* || blueCFD-!Core 2.0-1 || OpenFOAM 2.0.x ||
@@ -497,7 +497,7 @@ The version of OpenFOAM 2.0.x referred to here is from November 28th, 2011, runn
 (1) This was no longer working due to a bug report: [http://www.openfoam.com/mantisbt/view.php?id=327#c776]
 
 <br>
-== blueCFD-!Core 2.0-1 only ==
+== blueCFD-Core 2.0-1 only ==
 The version of OpenFOAM 2.0.x referred to here is from November 28th, 2011, running on a machine with Linux.
 
 || *Tutorial relative path* || blueCFD-!Core 2.0-1 || OpenFOAM 2.0.x ||
